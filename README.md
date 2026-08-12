@@ -49,6 +49,6 @@ e onde estão as limitações.
 
 ## Contato
 
-- **LinkedIn** — [linkedin.com/in/julio-cesar-311638428](https://www.linkedin.com/in/julio-cesar-311638428/)
+- **LinkedIn** — [linkedin.com/in/juliocesargomesdesouza](https://www.linkedin.com/in/juliocesargomesdesouza/)
 - **E-mail** — juliocesar.gssouza@gmail.com
 - **Localização** — Amparo, São Paulo
