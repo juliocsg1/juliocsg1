@@ -1,7 +1,7 @@
 # Julio Cesar Gomes de Souza
 
 Estudante do 3º ano do Técnico em **Desenvolvimento de Sistemas** na ETEC João Belarmino,
-em Amparo–SP. **Procuro estágio na área de desenvolvimento.**
+em Amparo–SP. **Procuro vaga de estágio ou júnior em desenvolvimento.**
 
 Gosto de projetos que saem do exercício de aula: coisas que consomem API de verdade,
 guardam dado em banco, tratam erro e rodam na mão de alguém. Os repositórios abaixo são
